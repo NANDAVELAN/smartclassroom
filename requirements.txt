@@ -1,0 +1,18 @@
+# Smart Classroom — Python Backend Requirements
+# Install with:  pip install -r requirements.txt
+
+# MQTT client — subscribe to ESP32 data
+paho-mqtt>=1.6.1
+
+# Dashboard (Step 4)
+streamlit>=1.32.0
+plotly>=5.20.0
+
+# ML layer (Step 5)
+scikit-learn>=1.4.0
+pandas>=2.2.0
+numpy>=1.26.0
+statsmodels>=0.14.0   # for ARIMA AQI forecasting
+
+# Utilities
+python-dateutil>=2.9.0
