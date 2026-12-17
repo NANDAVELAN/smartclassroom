@@ -9,8 +9,8 @@
 #include <ArduinoJson.h>
 
 /* ── USER CONFIG ─────────────────────────────────────────── */
-const char* WIFI_SSID      = "Helping the poor is my passion";
-const char* WIFI_PASSWORD  = "Hari@1385HSPT";
+const char* WIFI_SSID      = "YOUR_WIFI_NAME";
+const char* WIFI_PASSWORD  = "YOUR_WIFI_PASSWORD";
 
 const char* MQTT_BROKER    = " 10.43.25.55";
 const int   MQTT_PORT      = 1883;
